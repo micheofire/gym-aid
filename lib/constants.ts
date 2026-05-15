@@ -1,0 +1,72 @@
+export const DEFAULT_PLAN = [
+  {
+    day: "Monday",
+    label: "Push",
+    focus: "Chest · Shoulders · Triceps",
+    color: "#e85d04",
+    sort_order: 0,
+    exercises: [
+      "Flat Barbell Bench Press",
+      "Incline DB Press",
+      "Machine Chest Fly",
+      "Seated DB Shoulder Press",
+      "Lateral Raises",
+      "Tricep Pushdown (Cable)",
+    ],
+  },
+  {
+    day: "Wednesday",
+    label: "Pull",
+    focus: "Back · Biceps · Rear Delts",
+    color: "#0077ff",
+    sort_order: 1,
+    exercises: [
+      "Lat Pulldown",
+      "Seated Cable Row",
+      "Single-Arm DB Row",
+      "Face Pulls",
+      "Dumbbell Bicep Curl",
+      "Hammer Curls",
+    ],
+  },
+  {
+    day: "Thursday",
+    label: "Legs",
+    focus: "Quads · Hamstrings · Glutes · Calves",
+    color: "#2e7d32",
+    sort_order: 2,
+    exercises: [
+      "Leg Press",
+      "Goblet Squat (DB)",
+      "Leg Curl (Machine)",
+      "Leg Extension (Machine)",
+      "Romanian Deadlift (DB)",
+      "Standing Calf Raise",
+    ],
+  },
+  {
+    day: "Saturday",
+    label: "Upper",
+    focus: "Full Upper Body · Arms · Abs",
+    color: "#7b2ff7",
+    sort_order: 3,
+    exercises: [
+      "Cable Chest Press",
+      "Machine Shoulder Press",
+      "Wide-Grip Pulldown",
+      "EZ Bar Curl",
+      "Overhead Tricep Extension",
+      "Cable Crunch",
+    ],
+  },
+];
+
+export const DAYS_OF_WEEK = [
+  "Monday",
+  "Tuesday",
+  "Wednesday",
+  "Thursday",
+  "Friday",
+  "Saturday",
+  "Sunday",
+];
