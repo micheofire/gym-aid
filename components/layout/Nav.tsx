@@ -34,7 +34,7 @@ export default function Nav() {
           <div className="w-8 h-8 bg-orange-500 rounded-lg flex items-center justify-center">
             <Dumbbell className="w-4 h-4 text-white" />
           </div>
-          <span className="font-semibold text-white text-lg">Gym Aid</span>
+          <span className="font-semibold text-white text-lg">Fire Gym Log</span>
         </div>
 
         <nav className="flex-1 px-3 py-4 space-y-1">

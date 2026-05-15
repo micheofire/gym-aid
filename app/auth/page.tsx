@@ -46,8 +46,8 @@ export default function AuthPage() {
           <div className="w-12 h-12 bg-orange-500 rounded-xl flex items-center justify-center mb-4">
             <Dumbbell className="w-6 h-6 text-white" />
           </div>
-          <h1 className="text-2xl font-bold text-white">Gym Aid</h1>
-          <p className="text-zinc-400 text-sm mt-1">Your personal workout tracker</p>
+          <h1 className="text-2xl font-bold text-white">Fire Gym Log</h1>
+          <p className="text-zinc-400 text-sm mt-1">Track your lifts, chase your PRs</p>
         </div>
 
         <div className="bg-zinc-900 rounded-2xl p-6 border border-zinc-800">

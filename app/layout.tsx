@@ -16,8 +16,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Gym Aid",
-  description: "Your personal workout tracker",
+  title: "Fire Gym Log",
+  description: "Track your lifts, chase your PRs",
 };
 
 export default async function RootLayout({

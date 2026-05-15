@@ -1,4 +1,4 @@
-# Gym Aid — Workout Tracker
+# Fire Gym Log
 
 A full-stack workout tracker built with Next.js 14, Supabase, and Tailwind CSS.
 
@@ -27,7 +27,7 @@ A full-stack workout tracker built with Next.js 14, Supabase, and Tailwind CSS.
 
 ```bash
 git clone <repo>
-cd gym-aid
+cd fire-gym-log
 npm install
 ```
 
